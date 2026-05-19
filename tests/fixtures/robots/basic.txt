@@ -1,0 +1,10 @@
+# Example robots.txt
+User-agent: *
+Disallow: /private/
+Disallow: /tmp/
+Allow: /private/public-file.html
+
+User-agent: BadBot
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml
