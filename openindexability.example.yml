@@ -1,0 +1,26 @@
+# Example OpenIndexability config file.
+# Run with: openindexability audit --config openindexability.yml
+# CLI flags override values set here.
+
+target: "https://example.com"
+max_urls: 1000
+concurrency: 10
+timeout: 15
+respect_robots: true
+ai_enabled: false
+
+checks:
+  sitemap: true
+  robots: true
+  indexability: true
+  canonical: true
+  metadata: true
+  schema: true
+  ai_readiness: true
+
+thresholds:
+  title_min_length: 20
+  title_max_length: 65
+  meta_description_min_length: 50
+  meta_description_max_length: 160
+  thin_content_word_count: 150
